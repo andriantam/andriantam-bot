@@ -36,7 +36,7 @@ client = OpenAI(
 # )
 
 user_name = ""
-session_id = str(uuid.uuid4())
+session_id = ""
 
 last_bot_message=""
 
@@ -65,9 +65,12 @@ def check_username_or_id(user):
     return user_id
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
+    global session_id
+    user = update.effective_user
+    session_id = check_username_or_id(user)+"-"+str(uuid.uuid4())
     global user_name
     """Send a welcome message and initiate conversation when /start command is issued."""
-    user = update.effective_user
+    
 
     await update.message.reply_html(
         rf"Hi {user.mention_html()}! Nice to meet you! How can i help you? ☺️"
@@ -138,24 +141,24 @@ async def send_reply(update: Update, memory, context) -> any:
     last_bot_message=llm_reply
     await update.message.reply_text(llm_reply)
 
-    print(f"current context: {memory.context}")
-    print(f"user prompt: {update.message.text}")
-    print(f"bot reply: {llm_reply}")
-
 async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
-    
+    global session_id
+    if not session_id:
+        session_id = check_username_or_id(update.effective_user)+"-"+str(uuid.uuid4())
     """Generate and send a reply to the user with improved photo generation flow."""
     if update.message.text == "":
         return
 
     # need to force user when user session ended
     try:
+        print(check_username_or_id(update.effective_user))
+        print(session_id)
         await zep.memory.add_session(
         user_id=check_username_or_id(update.effective_user),
         session_id=session_id,
     )
-    except: 
-        print('user session already exists')
+    except Exception as e: 
+        print(e)
 
     await zep.memory.add(
     session_id=session_id,
@@ -163,6 +166,7 @@ async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
 )
 
     memory = await zep.memory.get(session_id=session_id)
+    print(memory)
     message_text=update.message.text.lower()
     # if any(q in message_text for q in ["show me"]):
     #     # override chat manually
