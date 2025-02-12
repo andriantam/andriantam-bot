@@ -35,9 +35,6 @@ client = OpenAI(
 #     api_key=os.getenv("OPENAI_API_KEY"),
 # )
 
-user_name = ""
-session_id = ""
-
 last_bot_message=""
 
 # if you have content from a website to be scraped
@@ -66,10 +63,12 @@ def check_username_or_id(user):
     print(user_id)
     return user_id
 
+def generate_session_id(user_id):
+    return check_username_or_id(user_id)+"-"+str(uuid.uuid4())
+
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
-    global session_id
     user = update.effective_user
-    session_id = check_username_or_id(user)+"-"+str(uuid.uuid4())
+    session_id = generate_session_id(user)
     global user_name
     """Send a welcome message and initiate conversation when /start command is issued."""
     
@@ -87,16 +86,21 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     # await context.bot.send_photo(chat_id=update.effective_chat.id, photo=photo_url)
 
     await zep.user.add(
-    user_id=check_username_or_id(user),
-    first_name=user_name,
-)
+        user_id=check_username_or_id(user),
+        first_name=user_name,
+    )
+
+    context.user_data['user_id'] = check_username_or_id(user)
+    context.user_data['user_name'] = user.first_name + " " + user.last_name
+    context.user_data['session_id'] = session_id
+
     await zep.memory.add_session(
         user_id=check_username_or_id(user),
-        session_id=session_id,
+        session_id=context.user_data['session_id'],
     )
 
     await zep.memory.add(
-    session_id=session_id,
+    session_id=context.user_data['session_id'],
     messages=[Message(role_type="system", role="system", content=get_file('rules'))],
 )
     
@@ -118,9 +122,6 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
 
 async def send_reply(update: Update, memory, context) -> any:
     global last_bot_message
-    global session_id
-    # if not session_id:
-    # session_id = check_username_or_id(update.effective_user)+"-"+str(uuid.uuid4())
     await context.bot.send_chat_action(chat_id=update.effective_chat.id, action="typing")
 
     messages = [
@@ -140,37 +141,46 @@ async def send_reply(update: Update, memory, context) -> any:
 
     llm_reply = response.choices[0].message.content
     await zep.memory.add(
-    session_id=session_id,
-    messages=[Message(role_type="assistant", role=bot_name, content=llm_reply)],
-)
+        session_id=context.user_data['session_id'],
+        messages=[Message(role_type="assistant", role=bot_name, content=llm_reply)],
+    )
     last_bot_message=llm_reply
     await update.message.reply_text(llm_reply)
 
 async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
-    global session_id
-    # if not session_id:
-    # session_id = check_username_or_id(update.effective_user)+"-"+str(uuid.uuid4())
+    print(context.user_data)
+    print(update.effective_user)
+    if not "session_id" in context.user_data:
+        context.user_data['session_id'] = generate_session_id(update.effective_user)
+    if not "user_id" in context.user_data:
+        context.user_data['user_id'] = check_username_or_id(update.effective_user)
+        
+        # need to force user when user session ended
+        try:
+            await zep.memory.add_session(
+            user_id=check_username_or_id(update.effective_user),
+            session_id=context.user_data['session_id'],
+        )
+        except Exception as e: 
+            print(e)
+    if not "user_name" in context.user_data:
+        context.user_data['user_name'] = update.effective_user.first_name + " " + update.effective_user.last_name
+    
+
     """Generate and send a reply to the user with improved photo generation flow."""
     if update.message.text == "":
         return
 
-    # need to force user when user session ended
-    try:
-        await zep.memory.add_session(
-        user_id=check_username_or_id(update.effective_user),
-        session_id=session_id,
-    )
-    except Exception as e: 
-        print(e)
+    
 
-    print(session_id)
+    print(context.user_data['session_id'])
 
     await zep.memory.add(
-    session_id=session_id,
-    messages=[Message(role_type="user", role=user_name, content=update.message.text)],
+    session_id=context.user_data['session_id'],
+    messages=[Message(role_type="user", role=context.user_data['user_name'], content=update.message.text)],
 )
 
-    memory = await zep.memory.get(session_id=session_id)
+    memory = await zep.memory.get(session_id=context.user_data['session_id'])
     message_text=update.message.text.lower()
     # if any(q in message_text for q in ["show me"]):
     #     # override chat manually
