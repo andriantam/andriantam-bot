@@ -3,3 +3,8 @@ openai==1.52.0
 python-dotenv==1.0.1
 python-telegram-bot==21.1.1
 httpx==0.27.2
+zep-cloud
+openai
+rich
+python-dotenv
+packaging

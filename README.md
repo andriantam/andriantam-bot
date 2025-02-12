@@ -47,7 +47,7 @@ Zep is a Long term memory system to store chats in a "long term memory" using gr
 python3 -m venv venv
 source venv/bin/activate
 pip3 install -r requirements.txt
-pip3 install zep-cloud openai rich python-dotenv
+<!-- pip3 install zep-cloud openai rich python-dotenv -->
 ```
 
 ## Create your own rules and context
@@ -63,7 +63,7 @@ edit the 2 files according to your liking
 
 ```
 
-python bot.py
+python main.py
 
 ```
 
