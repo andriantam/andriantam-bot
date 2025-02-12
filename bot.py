@@ -52,9 +52,11 @@ def get_file(filename):
         from pathlib import Path
         file_data = Path(f'{filename}.txt').read_text()
         file_data = file_data.replace('\n', '')
+        return file_data
     except:
         print('error in reading text')
-    return file_data
+        return 'no data available'
+    
 
 def check_username_or_id(user):
     if user.username:
@@ -117,8 +119,8 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
 async def send_reply(update: Update, memory, context) -> any:
     global last_bot_message
     global session_id
-    if not session_id:
-        session_id = check_username_or_id(update.effective_user)+"-"+str(uuid.uuid4())
+    # if not session_id:
+    # session_id = check_username_or_id(update.effective_user)+"-"+str(uuid.uuid4())
     await context.bot.send_chat_action(chat_id=update.effective_chat.id, action="typing")
 
     messages = [
@@ -146,8 +148,8 @@ async def send_reply(update: Update, memory, context) -> any:
 
 async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
     global session_id
-    if not session_id:
-        session_id = check_username_or_id(update.effective_user)+"-"+str(uuid.uuid4())
+    # if not session_id:
+    # session_id = check_username_or_id(update.effective_user)+"-"+str(uuid.uuid4())
     """Generate and send a reply to the user with improved photo generation flow."""
     if update.message.text == "":
         return
