@@ -189,13 +189,13 @@ async def delete_user(update: Update, context: ContextTypes.DEFAULT_TYPE) -> Non
 
 def main() -> None:
     """Start the bot."""
-    application = Application.builder().token(bot_token).read_timeout(30).write_timeout(30).build()
+    app = Application.builder().token(bot_token).read_timeout(30).write_timeout(30).build()
 
-    application.add_handler(CommandHandler("start", start))
-    application.add_handler(CommandHandler("restart", delete_user))
-    application.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, bot_reply))
+    app.add_handler(CommandHandler("start", start))
+    app.add_handler(CommandHandler("restart", delete_user))
+    app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, bot_reply))
 
-    application.run_polling(allowed_updates=Update.ALL_TYPES)
+    app.run_polling(allowed_updates=Update.ALL_TYPES)
 
 
 if __name__ == "__main__":
