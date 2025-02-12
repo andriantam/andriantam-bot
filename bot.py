@@ -98,10 +98,10 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     messages=[Message(role_type="system", role="system", content=get_file('rules'))],
 )
     
-    await zep.memory.add(
-    session_id=session_id,
-    messages=[Message(role_type="assistant", role=bot_name, content=get_file('facts'))],
-)
+#     await zep.memory.add(
+#     session_id=session_id,
+#     messages=[Message(role_type="assistant", role=bot_name, content=get_file('facts'))],
+# )
     
     # additional context to zep without loading openai
     # await zep.memory.add(
@@ -116,6 +116,9 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
 
 async def send_reply(update: Update, memory, context) -> any:
     global last_bot_message
+    global session_id
+    if not session_id:
+        session_id = check_username_or_id(update.effective_user)+"-"+str(uuid.uuid4())
     await context.bot.send_chat_action(chat_id=update.effective_chat.id, action="typing")
 
     messages = [
@@ -151,8 +154,6 @@ async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
 
     # need to force user when user session ended
     try:
-        print(check_username_or_id(update.effective_user))
-        print(session_id)
         await zep.memory.add_session(
         user_id=check_username_or_id(update.effective_user),
         session_id=session_id,
@@ -160,13 +161,14 @@ async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
     except Exception as e: 
         print(e)
 
+    print(session_id)
+
     await zep.memory.add(
     session_id=session_id,
     messages=[Message(role_type="user", role=user_name, content=update.message.text)],
 )
 
     memory = await zep.memory.get(session_id=session_id)
-    print(memory)
     message_text=update.message.text.lower()
     # if any(q in message_text for q in ["show me"]):
     #     # override chat manually
