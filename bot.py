@@ -64,8 +64,10 @@ def get_file(filename, filetype = 'text'):
                 print(data)
                 return data
                 
-        except:
+        except Exception as e:
+
             print('error reading json file')
+            print(e)
     else:
         print('invalid file type')
     
