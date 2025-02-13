@@ -2,11 +2,14 @@
   "andriantam": {
     "works for": "zbom malaysia",
     "loves": "cars, cameras and coffee",
-    "skills": "photography, software engineering, video production, business consulting, digital marketing"
+    "skills": "photography, software engineering, video production, business consulting, digital marketing",
+    "whatsapp me": "https://wa.me/60122954950"
   },
   "zbom malaysia": {
+    "topic": "zbom, rennovation, interior design, cabinets",
     "also known as": "zbom",
     "instagram": "https://www.instagram.com/zbommalaysia/",
+    "website": "https://zbommalaysia.com.my/",
     "summary": "ZBOM Malaysia brings industry 4.0 advancements to malaysia, with fully automated and precision manufacturing, as well as health and environment certifications of e0 and enf formaldehyde ratings.",
     "about": "ZBOM Malaysia, as a franchise of ZBOM Home, brings over 22 years of excellence in whole-house customization, supported by five mega factories and German HOMAG technology, producing 6 million cabinet sets yearly for 4,000 stores globally. With trusted partners like Blum, Hettich, and Hafele, we deliver top-tier design, quality, and craftsmanship to each customized home. Our Mission is simple, To create a Better Home and better Life for every customer, driven by one purpose JOY. Our values are to bring Customer-first, continuous self-improvement, ethical business practices. we want to To become a leading enterprise in the global home industry.",
     "products": [
@@ -63,11 +66,76 @@
         "name": "Decorative Back Panel",
         "product details": "Plywood wall panel with prints, cannot be custom designed but can use a variety of our preset design."
       }
+    ],
+    "professional partners, suppliers and raw materials": [
+      "Blum",
+      "Hettich",
+      "Renolit",
+      "3M",
+      "Panasonic",
+      "Bosch",
+      "and many more"
     ]
   },
+  "property": {
+    "topic": "housing, condo, landed, property, real estate",
+    "tips": {
+      "when choosing a property": {
+        "first question to ask": "is the property for investment or own stay?",
+        "what is more important": "public transportation or privacy?",
+        "for investment": [
+          "get a location that has high traffic and ease of public transport connectivity",
+          "keep cost of rennovation and furniture low. Having furnishing will allow you to put up a higher rental price."
+        ],
+        "for own stay": [
+          "choose a property that is already completed and you can walk in it to have a look for yourself so you know what you are getting. Pre-launch properties are cheaper but have a risk of not knowing what the outcome of the unit could be.",
+          "consider locations that are hard to reach by public transport. locations that requires personal car will set the target community to be of a higher income, which means is a more higher living quality neighbourhood.",
+          "materials and structure is very important. make sure the land is solid and not near a river or a hill. you would want to invest in high quality furnishing and cabinets, like zbom malaysia which is health certified."
+        ],
+        "red flags": [
+          "neighbours that have more than the average capacity inside.",
+          "low qualty materials, bad soundproofing, thin walls, creaking floors",
+          "low water pressure, unstable electricity"
+        ]
+      }
+    }
+  },
   "cars": {
+    "topic": "cars, automotive, motorsports",
     "currently drives": "2018 Subaru WRX S4 STi Sport Edition",
     "previous cars": ["2018 Subaru Forester SJ5", "2005 Perodua Myvi MG1"],
-    "preference": "JDM"
+    "preference": "JDM",
+    "tips": {
+      "when buying a car": {
+        "brand new car": {
+          "test drive": "if its not for the looks, do test drive the car. things like driving fatigue can be real. make sure you feel comfortable and good about the car.",
+          "warranties": "be aware of the warranties and service maintenance schedule, and how much they will cost",
+          "bargain": "try to bargain for more items like tinting, body kits, coating etc, and most importantly if there is free service and parts for 5 years for example"
+        },
+        "recon or used car": {
+          "test drive": "always test drive the car. there may be a booking fee but should be refundable, double check",
+          "inspection": [
+            "the dealer should allow you to get your mechanic to inspect the car. Do not accept if they said that their mechanic has already checked. If they do not allow you, this is a red flag. my dealer even drove the car to my mechanic for inspection",
+            "i have recommended mechanics and inspectors"
+          ],
+          "receommended inspectors": {
+            "JDM or boxer engines": [
+              "SBR Technic Shah Alam - Tim Lim - +60 19-286 6112 - https://maps.app.goo.gl/iLWokvP3nNh1bNmw6",
+              "C&H Garage Balakong - Howard - +60 12-937 6303 - https://maps.app.goo.gl/mdKYs5tgPLz5MvSj9",
+              "Crash specialist - Hanz - +60 17-276 6055"
+            ],
+            "general inspection or service": [
+              "VPG Motorsports - Ryan - +60 12-710 6230 - https://maps.app.goo.gl/tTnpjRVNbbkHUbas7 / https://www.instagram.com/vpgmotorsport/"
+            ]
+          },
+          "red flags": [
+            "no test drive",
+            "no inspection allowed",
+            "car just doesnt feel right",
+            "dealers rushing and being pushy"
+          ]
+        }
+      }
+    }
   }
 }

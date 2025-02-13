@@ -4,6 +4,7 @@ import os
 from types import SimpleNamespace
 import uuid
 import re
+import time
 
 from telegram import ForceReply, Update
 from telegram.ext import (
@@ -61,7 +62,6 @@ def get_file(filename, filetype = 'text'):
             with open(f'{filename}.json') as f:
                 # data = json.load(f, object_hook=lambda d: SimpleNamespace(**d))
                 data = json.load(f)
-                print(data)
                 return data
                 
         except Exception as e:
@@ -77,13 +77,15 @@ def check_username_or_id(user):
         user_id = user.username
     else:
         user_id=str(user.id)
-    print(user_id)
     return user_id
 
 def generate_session_id(user_id):
     return check_username_or_id(user_id)+"-"+str(uuid.uuid4())
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
+    print('1. started')
+    # context.user_data['is_loading'] = True
+    # context.user_data['timer_count'] = 0
     user = update.effective_user
     session_id = generate_session_id(user)
     global user_name
@@ -91,7 +93,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     
 
     await update.message.reply_html(
-        rf"Hi {user.mention_html()}! Nice to meet you! How can i help you? ☺️"
+        rf"Hi {user.mention_html()}! Nice to meet you! Please wait while we initialise the chat for the best experience. Remember, I am only an AI chatbot so what I say may not be accurate."
     )
 
     user_name = user.mention_html()
@@ -102,14 +104,16 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     # photo_url = "start_photo.png"
     # await context.bot.send_photo(chat_id=update.effective_chat.id, photo=photo_url)
 
+    print('2. started and send to zep')
     await zep.user.add(
         user_id=check_username_or_id(user),
         first_name=user_name,
     )
 
     context.user_data['user_id'] = check_username_or_id(user)
-    context.user_data['user_name'] = user.first_name + " " + user.last_name
+    context.user_data['user_name'] = user.first_name
     context.user_data['session_id'] = session_id
+    context.user_data['last_bot_message'] = ''
 
     await zep.memory.add_session(
         user_id=check_username_or_id(user),
@@ -117,9 +121,9 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     )
 
     await zep.memory.add(
-    session_id=context.user_data['session_id'],
-    messages=[Message(role_type="system", role="system", content=get_file('rules'))],
-)
+        session_id=context.user_data['session_id'],
+        messages=[Message(role_type="system", role="system", content=get_file('rules'))],
+    )
     
 #     await zep.memory.add(
 #     session_id=session_id,
@@ -131,42 +135,94 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     #     session_id=session_id,
     #     messages=[Message(role_type="assistant", role="assistant", content=get_file('facts'))],
     # )
-    graph_stuff = await zep.graph.add(
+    await zep.graph.add(
         data=str(get_file('facts', 'json')),
         user_id=check_username_or_id(user),
         type="json",
     )
 
-async def send_reply(update: Update, memory, context) -> any:
-    global last_bot_message
-    await context.bot.send_chat_action(chat_id=update.effective_chat.id, action="typing")
+    # await update.message.reply_html(
+    #     rf"Loading..."
+    # )
 
-    messages = [
-            {"role": "system", "content": get_file('rules', 'text')},
-            {"role": "system", "content": str(get_file('facts', 'json'))},
-            {"role": "assistant", "content": last_bot_message},
-            {"role": "system", "content": memory.context},
-            {"role": "user", "content": update.message.text},
-        ]
+    # print(context.user_data)
 
-    response = client.chat.completions.create(
-            model=model,
-            messages=messages,
-            # tools=tools,
-        )
+    # while context.user_data['timer_count'] <= 5:
+    #     time.sleep(10)
+        
+    #     if context.user_data['timer_count'] == 0:
+    #         await update.message.reply_html(
+    #             rf"Starting up Neural Network..."
+    #         )
+        
+    #     if context.user_data['timer_count'] == 1:
+    #         await update.message.reply_html(
+    #             rf"[1/5] Establishing connection to Large Language Model..."
+    #         )
+        
+    #     if context.user_data['timer_count'] == 2:
+    #         await update.message.reply_html(
+    #             rf"[2/5] Connecting to OpenAI..."
+    #         )
+    #     if context.user_data['timer_count'] == 3:
+    #         await update.message.reply_html(
+    #             rf"[3/5] Downloading bot scripts..."
+    #         )
+    #     if context.user_data['timer_count'] == 4:
+    #         await update.message.reply_html(
+    #             rf"[4/5] Downloading Facts Database..."
+    #         )
+    #     if context.user_data['timer_count'] == 5:
+    #         await update.message.reply_html(
+    #             rf"[5/5] Building Long Term Memory Graph Nodes..."
+    #         )
+    #     context.user_data['timer_count']+=1
+    #     print(context.user_data['timer_count'])
+    #     if context.user_data['timer_count'] >= 6:
+    #         context.user_data['is_loading'] = False
+    #         await update.message.reply_html(
+    #             rf"Hi {user.mention_html()}! We are ready! How can I help you? "
+    #         )
+
+# async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
+#     await setup_user(update,context)
+
+
+# async def send_reply(update: Update, memory, context) -> any:
+#     global last_bot_message
+#     await context.bot.send_chat_action(chat_id=update.effective_chat.id, action="typing")
+
+#     print('6. compile message for openai')
+#     messages = [
+#             {"role": "system", "content": get_file('rules', 'text')},
+#             {"role": "system", "content": str(get_file('facts', 'json'))},
+#             {"role": "assistant", "content": last_bot_message},
+#             {"role": "system", "content": memory.context},
+#             {"role": "user", "content": update.message.text},
+#         ]
+
+#     print('7. hit openai')
+#     response = client.chat.completions.create(
+#             model=model,
+#             messages=messages,
+#             # tools=tools,
+#         )
     
 
-    llm_reply = response.choices[0].message.content
-    await zep.memory.add(
-        session_id=context.user_data['session_id'],
-        messages=[Message(role_type="assistant", role=bot_name, content=llm_reply)],
-    )
-    last_bot_message=llm_reply
-    await update.message.reply_text(llm_reply)
+#     print('8. openai reply, add to zep')
+#     llm_reply = response.choices[0].message.content
+#     await zep.memory.add(
+#         session_id=context.user_data['session_id'],
+#         messages=[Message(role_type="assistant", role=bot_name, content=llm_reply)],
+#     )
+#     last_bot_message=llm_reply
+#     print('9. send reply to telegram')
+#     await update.message.reply_text(llm_reply)
 
 async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
-    print(context.user_data)
-    print(update.effective_user)
+    print('3. inquiry sent')
+    # if context.user_data['is_loading']:
+    #     return
     if not "session_id" in context.user_data:
         context.user_data['session_id'] = generate_session_id(update.effective_user)
     if not "user_id" in context.user_data:
@@ -188,22 +244,50 @@ async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
     if update.message.text == "":
         return
 
-    
-
-    print(context.user_data['session_id'])
-
+    print('4. add inquiry to zep')
     await zep.memory.add(
-    session_id=context.user_data['session_id'],
-    messages=[Message(role_type="user", role=context.user_data['user_name'], content=update.message.text)],
-)
+        session_id=context.user_data['session_id'],
+        messages=[Message(role_type="user", role=context.user_data['user_name'], content=update.message.text)],
+    )
 
     memory = await zep.memory.get(session_id=context.user_data['session_id'])
+
+    print('5. get memory from zep')
     message_text=update.message.text.lower()
     # if any(q in message_text for q in ["show me"]):
     #     # override chat manually
     # else:
         # await send_reply(update,memory, context)
-    await send_reply(update,memory, context)
+    # await send_reply(update,memory, context)
+
+    await context.bot.send_chat_action(chat_id=update.effective_chat.id, action="typing")
+
+    print('6. compile message for openai')
+    messages = [
+            {"role": "system", "content": get_file('rules', 'text')},
+            {"role": "system", "content": str(get_file('facts', 'json'))},
+            {"role": "assistant", "content": context.user_data['last_bot_message']},
+            {"role": "system", "content": memory.context},
+            {"role": "user", "content": update.message.text},
+        ]
+
+    print('7. hit openai')
+    response = client.chat.completions.create(
+            model=model,
+            messages=messages,
+            # tools=tools,
+        )
+    
+
+    print('8. openai reply, add to zep')
+    llm_reply = response.choices[0].message.content
+    await zep.memory.add(
+        session_id=context.user_data['session_id'],
+        messages=[Message(role_type="assistant", role=bot_name, content=llm_reply)],
+    )
+    context.user_data['last_bot_message']=llm_reply
+    print('9. send reply to telegram')
+    await update.message.reply_text(llm_reply)
 
 async def delete_user(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     global user_name
@@ -218,7 +302,7 @@ async def delete_user(update: Update, context: ContextTypes.DEFAULT_TYPE) -> Non
 
 def main() -> None:
     """Start the bot."""
-    app = Application.builder().token(bot_token).read_timeout(30).write_timeout(30).build()
+    app = Application.builder().token(bot_token).concurrent_updates(True).read_timeout(120).write_timeout(120).build()
 
     app.add_handler(CommandHandler("start", start))
     app.add_handler(CommandHandler("restart", delete_user))
