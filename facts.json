@@ -1,6 +1,8 @@
 {
   "andriantam": {
-    "works for": "zbom malaysia"
+    "works for": "zbom malaysia",
+    "loves": "cars, cameras and coffee",
+    "skills": "photography, software engineering, video production, business consulting, digital marketing"
   },
   "zbom malaysia": {
     "also known as": "zbom",
@@ -31,7 +33,41 @@
       {
         "name": "PET",
         "product details": "made out of MDF Board, usually is applied like a stick on, it is food safe, safe from microplastics, recommended for kitchen, all imported, mostly from LG, has wrapped edge variant."
+      },
+      {
+        "name": "Sintered Stone",
+        "product details": "9mm of stone on aluminum frame, mostly as doors, man made / synthetic."
+      },
+      {
+        "name": "Lacquer",
+        "also known as": "water based spray",
+        "product details": "MDF Board, water based paint spray or powder coat, glittery, electrostatic process, can be submerged in water up to 70 hours all over (only water based), for curved cabinet designs (both)."
+      },
+      {
+        "name": "Vinyl Wrap",
+        "product details": "made out of MDF Board, it is a Wrapping, edgeless, has multiple pieces of frame, Nice texture"
+      },
+      {
+        "name": "Colour Glass",
+        "product details": "made out of MDF Board, has either aluminium frame or wrapped edge variant."
+      },
+      {
+        "name": "Aluminium Frame Glass",
+        "product details": "uses Tempered glass made with CCC Certification"
+      },
+      {
+        "name": "Leather",
+        "product details": "synthetic leather, Wrapped around an aluminium frame."
+      },
+      {
+        "name": "Decorative Back Panel",
+        "product details": "Plywood wall panel with prints, cannot be custom designed but can use a variety of our preset design."
       }
     ]
+  },
+  "cars": {
+    "currently drives": "2018 Subaru WRX S4 STi Sport Edition",
+    "previous cars": ["2018 Subaru Forester SJ5", "2005 Perodua Myvi MG1"],
+    "preference": "JDM"
   }
 }

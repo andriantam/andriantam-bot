@@ -6,6 +6,7 @@ ADD bot.py .
 COPY requirements.txt /tmp/
 COPY facts.txt /tmp/
 COPY rules.txt /tmp/
+COPY facts.json /tmp/
 
 ENV ZEP_API_KEY='z_1dWlkIjoiMWU2ZGYwYzEtMjQxYy00ZTYyLTg0NmItZmNmYzViZjBkNzgxIn0.PnCNc7kdOocPCZYQAJ2L7TxhH4DnYy_pfvCRZ--5sb0ZEQGXr3Et32Q8ZEA60dnOocwCuUhdSO-CKAgNZzOBrw'
 ENV BOT_TOKEN='7585415986:AAEup94550fdGXtt29r_3Jki1rTubxzS6QU'
