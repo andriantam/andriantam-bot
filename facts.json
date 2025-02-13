@@ -1,0 +1,37 @@
+{
+  "andriantam": {
+    "works for": "zbom malaysia"
+  },
+  "zbom malaysia": {
+    "also known as": "zbom",
+    "instagram": "https://www.instagram.com/zbommalaysia/",
+    "summary": "ZBOM Malaysia brings industry 4.0 advancements to malaysia, with fully automated and precision manufacturing, as well as health and environment certifications of e0 and enf formaldehyde ratings.",
+    "about": "ZBOM Malaysia, as a franchise of ZBOM Home, brings over 22 years of excellence in whole-house customization, supported by five mega factories and German HOMAG technology, producing 6 million cabinet sets yearly for 4,000 stores globally. With trusted partners like Blum, Hettich, and Hafele, we deliver top-tier design, quality, and craftsmanship to each customized home. Our Mission is simple, To create a Better Home and better Life for every customer, driven by one purpose JOY. Our values are to bring Customer-first, continuous self-improvement, ethical business practices. we want to To become a leading enterprise in the global home industry.",
+    "products": [
+      {
+        "name": "melamine",
+        "product details": "Could be particle board (chipboard) or plywood, Class A - cheapest from China, Class B > - more premium from Austria and Swiss etc, an 18mm can be 1.5x stronger than 16mm."
+      },
+      {
+        "name": "PVC",
+        "product details": "made from MDF Board, no sharp edges, smooth corners, nice indenting or emboss, More durable than melamine, Easy to clean and maintain."
+      },
+      {
+        "name": "Timber Veneer",
+        "product details": "High density fibre (HDF), 4 layers from timbre wood itself, realistic wood feel."
+      },
+      {
+        "name": "UV Lacquer (4G Panel)",
+        "product details": "technically like melamine but better film, made from particle board, strong, has a defined edge."
+      },
+      {
+        "name": "Nano Plate",
+        "product details": "made from Particle board, nice painted texture, less hand marks."
+      },
+      {
+        "name": "PET",
+        "product details": "made out of MDF Board, usually is applied like a stick on, it is food safe, safe from microplastics, recommended for kitchen, all imported, mostly from LG, has wrapped edge variant."
+      }
+    ]
+  }
+}

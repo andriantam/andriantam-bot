@@ -1,5 +1,7 @@
+import json
 import logging
 import os
+from types import SimpleNamespace
 import uuid
 import re
 
@@ -44,15 +46,28 @@ last_bot_message=""
 
 # print(soup)
 
-def get_file(filename):
-    try:
-        from pathlib import Path
-        file_data = Path(f'{filename}.txt').read_text()
-        file_data = file_data.replace('\n', '')
-        return file_data
-    except:
-        print('error in reading text')
-        return 'no data available'
+def get_file(filename, filetype = 'text'):
+    if filetype == 'text':
+        try:
+            from pathlib import Path
+            file_data = Path(f'{filename}.txt').read_text()
+            file_data = file_data.replace('\n', '')
+            return file_data
+        except:
+            print('error in reading text')
+            return 'no data available'
+    elif filetype == 'json':
+        try:
+            with open(f'{filename}.json') as f:
+                # data = json.load(f, object_hook=lambda d: SimpleNamespace(**d))
+                data = json.load(f)
+                print(data)
+                return data
+                
+        except:
+            print('error reading json file')
+    else:
+        print('invalid file type')
     
 
 def check_username_or_id(user):
@@ -114,10 +129,10 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     #     session_id=session_id,
     #     messages=[Message(role_type="assistant", role="assistant", content=get_file('facts'))],
     # )
-    await zep.graph.add(
-        data=get_file('facts'),
+    graph_stuff = await zep.graph.add(
+        data=str(get_file('facts', 'json')),
         user_id=check_username_or_id(user),
-        type="text",
+        type="json",
     )
 
 async def send_reply(update: Update, memory, context) -> any:
@@ -125,8 +140,8 @@ async def send_reply(update: Update, memory, context) -> any:
     await context.bot.send_chat_action(chat_id=update.effective_chat.id, action="typing")
 
     messages = [
-            {"role": "system", "content": get_file('rules')},
-            {"role": "system", "content": get_file('facts')},
+            {"role": "system", "content": get_file('rules', 'text')},
+            {"role": "system", "content": str(get_file('facts', 'json'))},
             {"role": "assistant", "content": last_bot_message},
             {"role": "system", "content": memory.context},
             {"role": "user", "content": update.message.text},
@@ -154,7 +169,7 @@ async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
         context.user_data['session_id'] = generate_session_id(update.effective_user)
     if not "user_id" in context.user_data:
         context.user_data['user_id'] = check_username_or_id(update.effective_user)
-        
+
         # need to force user when user session ended
         try:
             await zep.memory.add_session(
