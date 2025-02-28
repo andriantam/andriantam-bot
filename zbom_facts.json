@@ -218,8 +218,10 @@
             "Melamine - Caramel Pink",
             "Melamine - Silver Pear Gray",
             "Decorative Back Panel - Gray Grid",
-            "Melamine - Gray Dermatoglyph"
+            "Melamine - Gray Dermatoglyph",
+            "Melamine - Warm White"
           ],
+          "countertop": "Gothenburg Classic Crystal Gray",
           "sentiments": "bright beige colors with some gray accents, subtle pink pops around",
           "reference link": "https://www.zbomhome.com/p_display.php?id=67"
         },
@@ -228,12 +230,15 @@
           "doors": [
             "Group 1 Melamine - A Class Star-studded",
             "Group 3 Eco-friendly Water-based Paint Ancient Gray",
-            "Group 1 Melamine - A Class Supreme Gray"
+            "Group 1 Melamine - A Class Supreme Gray",
+            "Group 4 PVC - A Class Iron Gun Silver"
           ],
           "carcass": [
             "Melamine - Dark Cloud Gray",
-            "Decorative Back Panel - Jin Mi"
+            "Decorative Back Panel - Jin Mi",
+            "Melamine - Saab Stone Grain"
           ],
+          "countertop": "Corina Platinum - B Class Snow Cloud",
           "sentiments": "has grays, contrast well with beige doors, supplemented with warm lighting strips",
           "reference link": ""
         },
@@ -243,14 +248,18 @@
             "Group 1 Melamine - A Class Beige",
             "Group 1 Melamine - A Class Dark Cloud Gray",
             "Group 1 Melamine - A Class Silver Pear Yellow",
-            "Group 1 Melamine - A Class Silver Pear Gray"
+            "Group 1 Melamine - A Class Silver Pear Gray",
+            "Group 1 Melamine - A Class Silver Pear Ash",
+            "Group 1 Melamine - A Class Black Stone Grain"
           ],
           "carcass": [
             "Melamine - Fir",
             "Melamine - Saab Stone Grain",
             "Melamine - Gray Dermatoglyph",
-            "Powder Spraying - Dark Blue"
+            "Powder Spraying - Dark Blue",
+            "Melamine - Warm White"
           ],
+          "countertop": "Gothenburg Deluxe Xuening",
           "sentiments": "has grays, contrast well with beige doors, supplemented with warm lighting strips",
           "reference link": ""
         },
@@ -258,9 +267,11 @@
           "name": "High Times II",
           "doors": [
             "Group 1 Melamine - A Class Beige",
-            "Group 1 Melamine - A Class Fir"
+            "Group 1 Melamine - A Class Fir",
+            "Group 1 Melamine - A Class Black Stone Grain"
           ],
           "carcass": ["Melamine - Fir"],
+          "countertop": "Gothenburg Deluxe Elizabeth",
           "sentiments": "clean white and dark wood colors close to muji, but darker",
           "reference link": ""
         },
@@ -270,7 +281,8 @@
             "Group 1 Melamine - A Class Monihei",
             "Group 1 Melamine - A Class Cloud Mud White"
           ],
-          "carcass": ["Melamine - Monihei"],
+          "carcass": ["Melamine - Monihei", "Melamine - Saab Stone Grain"],
+          "countertop": "Corina Platinum - A Class Murdol Gray",
           "sentiments": "dark classic wood shelvings with a contrast of white",
           "reference link": ""
         },
@@ -280,15 +292,18 @@
             "Group 1 Melamine - B Class Gray Cashmere",
             "Group 1 Melamine - A Class Chromix Anthracite",
             "Group 1 Melamine - A Class Moluo Cocoa",
-            "Group 4 PVC - A Class Dark Gray Elm"
+            "Group 4 PVC - A Class Dark Gray Elm",
+            "Group 2 Melamine - B Class Gray Oak"
           ],
           "carcass": [
             "Melamine - Beige Cashmere",
             "Melamine - Chromix Anthracite",
             "Melamine - Moluo Cocoa",
-            "Decorative Back Panel - Meilange"
+            "Decorative Back Panel - Meilange",
+            "Melamine - Saab Stone Grain"
           ],
-          "sentiments": "dark classic wood shelvings with a contrast of white",
+          "countertop": "Corina Platinum - A Class Tianshan White",
+          "sentiments": "dark classic wood shelvings with a contrast of white, abit muji kitchen",
           "reference link": ""
         },
         {
@@ -303,6 +318,7 @@
             "Melamine - Silver Pear Gray",
             "Melamine - Light Gray Cotton-linen"
           ],
+          "countertop": "Sintered Stone - C Class Pandora",
           "sentiments": "a white punch with some hints of natural wood colors",
           "reference link": ""
         },
@@ -316,8 +332,10 @@
           "carcass": [
             "Melamine - Misty Orange",
             "Melamine - Silver Pear Gray",
-            "PET - Gray Grid"
+            "PET - Gray Grid",
+            "Melamine - Saab Stone Grain"
           ],
+          "countertop": "Gothenburg Classic Starry Gray",
           "sentiments": "funky orange that matches well with scandinavian theme with beige doors and bronze accessories",
           "reference link": ""
         },
@@ -329,8 +347,10 @@
           ],
           "carcass": [
             "Melamine - Gray Dermatoglyph",
-            "Decorative Back Panel - Terrazzo"
+            "Decorative Back Panel - Terrazzo",
+            "Melamine - Saab Stone Grain"
           ],
+          "countertop": "Corina Platinum - B Class Heimu Cliff",
           "sentiments": "luxurious gray door panels with golden stripes",
           "reference link": ""
         },
@@ -345,16 +365,22 @@
             "Melamine - Saab Stone Grain",
             "Melamine - Silver Pear Gray"
           ],
+          "countertop": "Corina Platinum - B Class Snow Cloud",
           "sentiments": "creamy white doors with dark natural wood color and hints of mustard yellow",
           "reference link": ""
         },
         {
-          "name": "San Carlo II",
+          "name": "San Carlo II & III",
           "doors": [
             "Group 1 Melamine - A Class Moluo Cocoa",
             "Group 3 PET - A Class Streamer"
           ],
-          "carcass": ["Melamine - Moluo Cocoa", "Melamine - Striped Cyan"],
+          "carcass": [
+            "Melamine - Moluo Cocoa",
+            "Melamine - Striped Cyan",
+            "Melamine - Saab Stone Grain"
+          ],
+          "countertop": "Corina Platinum - B Class Snow Cloud",
           "sentiments": "classic dark wood with some light beige contrast",
           "reference link": ""
         },
@@ -373,9 +399,12 @@
           "doors": [
             "Group 1 Melamine - A Class Gray Dermatoglyph",
             "Group 3 Eco-friendly Water-based Paint - A Class Elegant White",
-            "Group 3 Eco-friendly Water-based Paint - A Class Soot Green"
+            "Group 3 Eco-friendly Water-based Paint - A Class Soot Green",
+            "Group 8 Timber Veneer - C Class Elm",
+            "Group 3 Eco-friendly Water-based Paint - Ancient Gray"
           ],
-          "carcass": ["Melamine - Gray Dermatoglyph"],
+          "carcass": ["Melamine - Gray Dermatoglyph", "Melamine - Warm White"],
+          "countertop": "Gothenburg Deluxe Auspicious Cloud White",
           "sentiments": "when you want green in your design, abit like Pandan",
           "reference link": ""
         },
@@ -397,9 +426,15 @@
           "name": "Pianolude III",
           "doors": [
             "Group 3 Powder Spraying Lacquer - A Class Khaki Gray",
-            "Group 3 Powder Spraying Lacquer - A Class Graphite Gray"
+            "Group 3 Powder Spraying Lacquer - A Class Graphite Gray",
+            "Group 3 PET - A Class Gray Grid"
           ],
-          "carcass": ["Melamine - Gray Dermatoglyph", "PET - Gray Grid"],
+          "carcass": [
+            "Melamine - Gray Dermatoglyph",
+            "PET - Gray Grid",
+            "Melamine - Fir"
+          ],
+          "countertop": "Sintered Stone-B Class Snowy River",
           "sentiments": "a nice modern off white and gray theme",
           "reference link": ""
         },
@@ -413,8 +448,10 @@
           ],
           "carcass": [
             "Melamine - Moluo Cocoa",
-            "PET - Decorative Back Panel Grid"
+            "PET - Decorative Back Panel Grid",
+            "Melamine - Saab Stone Grain"
           ],
+          "countertop": "Sintered Stone- C Class Bohemia",
           "sentiments": "a dark or bright theme depending on white or gray doors, but mainly accent with maroon red, suitable for mediterranean theme",
           "reference link": ""
         },
@@ -425,7 +462,12 @@
             "Group 3 Eco-friendly Water-based Paint - A Class Amber Orange",
             "Group 1 Melamine - A Class Gray Dermatoglyph"
           ],
-          "carcass": ["Melamine - Gray Dermatoglyph"],
+          "carcass": [
+            "Melamine - Gray Dermatoglyph",
+            "Melamine - Warm White",
+            "Melamine - Saab Stone Grain"
+          ],
+          "countertop": "DuPont Stone Glacier Lake",
           "sentiments": "just like a red rock sea covered with white sand",
           "reference link": ""
         }
@@ -437,7 +479,8 @@
             "Group 4 PVC - A Class Elegant White Embossing",
             "Group 4 PVC - A Class White Oak"
           ],
-          "carcass": ["Melamine - White Wood Grain"],
+          "carcass": ["Melamine - White Wood Grain", "Melamine - Warm White"],
+          "countertop": "Corina Platinum - B Class Palm",
           "sentiments": "luxurious door panels with framed edges",
           "reference link": ""
         },
@@ -530,6 +573,36 @@
           "carcass": ["Melamine - Fir", "Melamine - Gray Coffee"],
           "sentiments": "very monotonous gray and white but the textured glass brings character",
           "reference link": ""
+        },
+        {
+          "name": "Zurich II",
+          "doors": ["Group 4 PVC - A Class Warm White Pockmarked Surface"],
+          "carcass": ["Melamine - Warm White", "Melamine - Gray Coffee"],
+          "countertop": "Corina Platinum - B Class Snow Cloud",
+          "sentiments": "very monotonous gray and white but the textured glass brings character",
+          "reference link": ""
+        },
+        {
+          "name": "Raphael",
+          "doors": [
+            "Group 3 Powder Spraying Lacquer - A Class Khaki Gray",
+            "Group 4 PVC - A Class Iron Gun Silver"
+          ],
+          "carcass": ["Melamine - Fir"],
+          "countertop": "Corina Platinum - A Class Milan White",
+          "sentiments": "very monotonous gray and white but the textured glass brings character",
+          "reference link": ""
+        },
+        {
+          "name": "Tasman Rock",
+          "doors": [
+            "Group 8 Sintered Stone - A Class Snowy River",
+            "Group 8 Timber Veneer - C Class Velveteen Brown"
+          ],
+          "carcass": ["Melamine - Saab Stone Grain"],
+          "countertop": "Sintered Stone - B Class Snowy River",
+          "sentiments": "very monotonous gray and white but the textured glass brings character",
+          "reference link": ""
         }
       ],
       "Pure": [
@@ -600,6 +673,37 @@
           "doors": ["Group 7 Timber Veneer - B Class Flow Cloud Walnut"],
           "carcass": ["Plywood Veneer - Dark Cloud Gray"],
           "sentiments": "feels oriental",
+          "reference link": ""
+        },
+        {
+          "name": "Komi Forest",
+          "doors": ["Group 8 Timber Veneer - C Class Oak Veneer"],
+          "carcass": ["Melamine - Gray Dermatoglyph", "Melamine - Gall"],
+          "sentiments": "very dark wood and classic, suitable for warm light, looks luxurious",
+          "reference link": ""
+        },
+        {
+          "name": "Bringle",
+          "doors": [
+            "Group 8 Leather - A Class Gray Embossing",
+            "Group 8 Leather - A Class Gray Horizontal Texture",
+            "Group 3 Powder Spraying Lacquer - A Class Graphite Gray"
+          ],
+          "carcass": [
+            "Melamine - Monihei",
+            "Decorative Back Panel - Forest Secret"
+          ],
+          "sentiments": "a wardrobe set with a leather finish",
+          "reference link": ""
+        },
+        {
+          "name": "Hepburn",
+          "doors": [
+            "Group 10 Leather - B Class Classic Gray",
+            "Group 1 Melamine - A Class Monihei"
+          ],
+          "carcass": ["Melamine - Monihei"],
+          "sentiments": "another leather option with dark wood accents",
           "reference link": ""
         }
       ]

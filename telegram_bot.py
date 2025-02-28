@@ -284,10 +284,13 @@ async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
 
     print('8. openai reply, add to zep')
     llm_reply = response.choices[0].message.content
-    await zep.memory.add(
-        session_id=context.user_data['session_id'],
-        messages=[Message(role_type="assistant", role=bot_name, content=llm_reply)],
-    )
+    try:
+        await zep.memory.add(
+            session_id=context.user_data['session_id'],
+            messages=[Message(role_type="assistant", role=bot_name, content=llm_reply[:2499])],
+        )
+    except Exception as e:
+        print(e)
     context.user_data['last_bot_message']=llm_reply
     print('9. send reply to telegram')
     await update.message.reply_text(llm_reply)
