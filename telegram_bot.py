@@ -28,6 +28,8 @@ base_url = os.getenv("BASE_URL")
 model = os.getenv("MODEL")
 zep = AsyncZep(api_key=os.environ.get("ZEP_API_KEY"))
 bot_name = os.getenv("BOT_NAME")
+fact_file = os.getenv("FACT_FILE")
+rules_file = os.getenv("RULES_FILE")
 
 client = OpenAI(
     base_url=base_url,
@@ -93,7 +95,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     
 
     await update.message.reply_html(
-        rf"Hi {user.mention_html()}! Nice to meet you! Please wait while we initialise the chat for the best experience. Remember, I am only an AI chatbot so what I say may not be accurate."
+        rf"Hi {user.mention_html()}! Nice to meet you! Remember, I am only an AI chatbot so what I say may not be accurate. How may I help you?"
     )
 
     user_name = user.mention_html()
@@ -122,21 +124,21 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
 
     await zep.memory.add(
         session_id=context.user_data['session_id'],
-        messages=[Message(role_type="system", role="system", content=get_file('rules'))],
+        messages=[Message(role_type="system", role="system", content=get_file(rules_file))],
     )
     
 #     await zep.memory.add(
 #     session_id=session_id,
-#     messages=[Message(role_type="assistant", role=bot_name, content=get_file('facts'))],
+#     messages=[Message(role_type="assistant", role=bot_name, content=get_file(fact_file))],
 # )
     
     # additional context to zep without loading openai
     # await zep.memory.add(
     #     session_id=session_id,
-    #     messages=[Message(role_type="assistant", role="assistant", content=get_file('facts'))],
+    #     messages=[Message(role_type="assistant", role="assistant", content=get_file(fact_file))],
     # )
     await zep.graph.add(
-        data=str(get_file('facts', 'json')),
+        data=str(get_file(fact_file, 'json')),
         user_id=check_username_or_id(user),
         type="json",
     )
@@ -194,8 +196,8 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
 
 #     print('6. compile message for openai')
 #     messages = [
-#             {"role": "system", "content": get_file('rules', 'text')},
-#             {"role": "system", "content": str(get_file('facts', 'json'))},
+#             {"role": "system", "content": get_file(rules_file, 'text')},
+#             {"role": "system", "content": str(get_file(fact_file, 'json'))},
 #             {"role": "assistant", "content": last_bot_message},
 #             {"role": "system", "content": memory.context},
 #             {"role": "user", "content": update.message.text},
@@ -227,6 +229,8 @@ async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
         context.user_data['session_id'] = generate_session_id(update.effective_user)
     if not "user_id" in context.user_data:
         context.user_data['user_id'] = check_username_or_id(update.effective_user)
+    if not "last_bot_message" in context.user_data:
+        context.user_data['last_bot_message'] = ""
 
         # need to force user when user session ended
         try:
@@ -264,8 +268,8 @@ async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
 
     print('6. compile message for openai')
     messages = [
-            {"role": "system", "content": get_file('rules', 'text')},
-            {"role": "system", "content": str(get_file('facts', 'json'))},
+            {"role": "system", "content": get_file(rules_file, 'text')},
+            {"role": "system", "content": str(get_file(fact_file, 'json'))},
             {"role": "assistant", "content": context.user_data['last_bot_message']},
             {"role": "system", "content": memory.context},
             {"role": "user", "content": update.message.text},
