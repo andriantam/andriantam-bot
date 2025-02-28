@@ -15,7 +15,15 @@
       "free design and 3D"
     ],
     "certifications": {
-      "from": ["CNAS", "SGS", "CQC", "FSC", "CFCC", "Global Green Tag"]
+      "from": ["CNAS", "SGS", "CQC", "FSC", "CFCC", "Global Green Tag"],
+      "Global Green Tag": "Global GreenTag certification is a prestigious ecolabel that independently assures the sustainability and fitness of products throughout their lifecycle. Recognised worldwide, it provides a robust framework for assessing a product’s environmental impact."
+    },
+    "pricing": {
+      "average cost for dining, kitchen, shoe rack, TV Cabinet, plaster ceiling, lighting, fans, labour": {
+        "1200 sf": "about RM 113,000.00 including 3 bedrooms",
+        "1400 sf": "about RM 128,000.00 including 4 bedrooms",
+        "1700 sf": "about RM 142,000.00 including 4 bedrooms"
+      }
     },
     "formaldehyde": {
       "zbom": "certified E0 and ENF internationally for your safety and quality of living.",
@@ -24,7 +32,7 @@
         "E1": "emissions at ≤0.124mg/m³",
         "E0": "emissions at ≤0.050mg/m³",
         "Super E0": "emissions at ≤0.35mg/m³, a standard used by Malaysia adopted from China for those who couldn't reach ENF",
-        "ENF": "emissions at ≤0.025mg/m³"
+        "ENF": "emissions at ≤0.025mg/m³, ENF is one of the strictest standards for formaldehyde emission in the world"
       }
     },
     "professional partners, suppliers and raw materials brands": {
@@ -755,7 +763,8 @@
             "Melamine - Monihei",
             "Decorative Back Panel - Forest Secret"
           ],
-          "sentiments": "a wardrobe set with a leather finish"
+          "sentiments": "a wardrobe set with a leather finish",
+          "dressing table": "has a shelf lift system, the dressing table can be an island or half to a wall. the materials are fixed at different leather options only."
         },
         {
           "name": "Hepburn",
