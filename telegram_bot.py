@@ -1,10 +1,8 @@
 import json
-import logging
 import os
 from types import SimpleNamespace
 import uuid
 import re
-import time
 
 from telegram import ForceReply, Update
 from telegram.ext import (
@@ -19,6 +17,7 @@ from openai import OpenAI
 
 from zep_cloud.client import AsyncZep
 from zep_cloud import Message
+
 
 load_dotenv()
 
