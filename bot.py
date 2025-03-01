@@ -1,5 +1,6 @@
 import json
 import os
+import time
 from types import SimpleNamespace
 import uuid
 import re
@@ -75,7 +76,7 @@ def get_file(filename, filetype = 'text'):
 
 def check_username_or_id(user):
     if user.username:
-        user_id = user.username
+        user_id = str(user.username) + '_' + str(user.id)
     else:
         user_id=str(user.id)
     return user_id
@@ -136,11 +137,38 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     #     session_id=session_id,
     #     messages=[Message(role_type="assistant", role="assistant", content=get_file(fact_file))],
     # )
-    await zep.graph.add(
-        data=str(get_file(fact_file, 'json')),
-        user_id=check_username_or_id(user),
-        type="json",
-    )
+    try:
+        await zep.graph.add(
+            data=str(get_file(fact_file, 'json')),
+            user_id=check_username_or_id(user),
+            type="json",
+        )
+
+        await zep.graph.add(
+            data=str(get_file('zbom_brands', 'json')),
+            user_id=check_username_or_id(user),
+            type="json",
+        )
+
+        await zep.graph.add(
+            data=str(get_file('zbom_design_enjoy', 'json')),
+            user_id=check_username_or_id(user),
+            type="json",
+        )
+
+        await zep.graph.add(
+            data=str(get_file('zbom_design_living', 'json')),
+            user_id=check_username_or_id(user),
+            type="json",
+        )
+
+        await zep.graph.add(
+            data=str(get_file('zbom_design_pure', 'json')),
+            user_id=check_username_or_id(user),
+            type="json",
+        )
+    except Exception as e:
+        print(e)
 
     # await update.message.reply_html(
     #     rf"Loading..."
@@ -221,6 +249,14 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
 #     await update.message.reply_text(llm_reply)
 
 async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
+    context.user_data['isLoading'] = True
+    # while context.user_data['isLoading']:
+    #     if context.user_data['isLoading']:
+    #         context.bot.send_chat_action(chat_id=update.effective_chat.id, action="typing")
+    #         time.sleep(5)
+    #     else:
+    #         break
+
     print('3. inquiry sent')
     # if context.user_data['is_loading']:
     #     return
@@ -268,7 +304,7 @@ async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
     print('6. compile message for openai')
     messages = [
             {"role": "system", "content": get_file(rules_file, 'text')},
-            {"role": "system", "content": str(get_file(fact_file, 'json'))},
+            {"role": "system", "content": str(get_file('zbom_facts_full', 'json'))},
             {"role": "assistant", "content": context.user_data['last_bot_message']},
             {"role": "system", "content": memory.context},
             {"role": "user", "content": update.message.text},
@@ -291,6 +327,7 @@ async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
         )
     except Exception as e:
         print(e)
+    context.user_data['isLoading'] = False
     context.user_data['last_bot_message']=llm_reply
     print('9. send reply to telegram')
     await update.message.reply_text(llm_reply)

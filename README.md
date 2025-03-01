@@ -70,3 +70,12 @@ python main.py
 ```
 
 ```
+
+## Deploy to Heroku
+
+```
+heroku ps:scale worker=1
+
+// bring down pod
+heroku ps:scale worker=0
+```
