@@ -1,92 +1,781 @@
 {
   "zbom malaysia": {
-    "topic": "zbom, rennovation, interior design, cabinets",
-    "also known as": "zbom",
-    "your role": "you represent zbom so say we",
-    "instagram": "https://www.instagram.com/zbommalaysia/",
-    "website": "https://zbommalaysia.com.my/",
-    "whatsapp": "https://wa.me/60122954950",
-    "location": {
-      "address": "VO3A-G-03, Menara Sunway Visio, Sunway Velocity, Lingkaran SV, 55100 Sunway, Wilayah Persekutuan Kuala Lumpur, Malaysia",
-      "google Maps location": "https://maps.app.goo.gl/RzVgcv9AoNhK4Bwv6",
-      "waze location": "https://waze.com/ul/hw283fcbd7"
+    "main info": {
+      "topic": "zbom, rennovation, interior design, cabinets",
+      "also known as": "zbom",
+      "your role": "you represent zbom so say we",
+      "instagram": "https://www.instagram.com/zbommalaysia/",
+      "website": "https://zbommalaysia.com.my/",
+      "whatsapp": "https://wa.me/60122954950",
+      "location": {
+        "address": "VO3A-G-03, Menara Sunway Visio, Sunway Velocity, Lingkaran SV, 55100 Sunway, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+        "google Maps location": "https://maps.app.goo.gl/RzVgcv9AoNhK4Bwv6",
+        "waze location": "https://waze.com/ul/hw283fcbd7"
+      },
+      "summary": "ZBOM Malaysia brings industry 4.0 advancements to malaysia, with fully automated and precision manufacturing, as well as health and environment certifications of e0 and enf formaldehyde ratings.",
+      "about": "ZBOM Malaysia, as a franchise of ZBOM Home, brings over 22 years of excellence in whole-house customization, supported by five mega factories and German HOMAG technology, producing 6 million cabinet sets yearly for 4,000 stores globally. With trusted partners like Blum, Hettich, and Hafele, we deliver top-tier design, quality, and craftsmanship to each customized home. Our Mission is simple, To create a Better Home and better Life for every customer, driven by one purpose JOY. Our values are to bring Customer-first, continuous self-improvement, ethical business practices. we want to To become a leading enterprise in the global home industry.",
+      "latest promotion": [
+        "additional 12 months warranty for our doors",
+        "free design and 3D"
+      ],
+      "certifications": {
+        "from": ["CNAS", "SGS", "CQC", "FSC", "CFCC", "Global Green Tag"],
+        "Global Green Tag": "Global GreenTag certification is a prestigious ecolabel that independently assures the sustainability and fitness of products throughout their lifecycle. Recognised worldwide, it provides a robust framework for assessing a product’s environmental impact."
+      },
+      "pricing": "for any inquiries, do whatsapp us. NEVER ASSUME COST OR PRICE.",
+      "formaldehyde": {
+        "zbom": "certified E0 and ENF internationally for your safety and quality of living.",
+        "ratings": {
+          "E2": "emissions at >0.124mg/m³",
+          "E1": "emissions at ≤0.124mg/m³",
+          "E0": "emissions at ≤0.050mg/m³",
+          "Super E0": "emissions at ≤0.35mg/m³, a standard used by Malaysia adopted from China for those who couldn't reach ENF",
+          "ENF": "emissions at ≤0.025mg/m³, ENF is one of the strictest standards for formaldehyde emission in the world"
+        }
+      },
+      "products": [
+        {
+          "name": "melamine",
+          "product details": "Could be particle board (chipboard) or plywood, Class A - cheapest from China, Class B > - more premium from Austria and Swiss etc, an 18mm can be 1.5x stronger than 16mm."
+        },
+        {
+          "name": "PVC",
+          "product details": "made from MDF Board, no sharp edges, smooth corners, nice indenting or emboss, More durable than melamine, Easy to clean and maintain."
+        },
+        {
+          "name": "Timber Veneer",
+          "product details": "High density fibre (HDF), 4 layers from timbre wood itself, realistic wood feel."
+        },
+        {
+          "name": "UV Lacquer (4G Panel)",
+          "product details": "technically like melamine but better film, made from particle board, strong, has a defined edge."
+        },
+        {
+          "name": "Nano Plate",
+          "product details": "made from Particle board, nice painted texture, less hand marks."
+        },
+        {
+          "name": "PET",
+          "product details": "made out of MDF Board, usually is applied like a stick on, it is food safe, safe from microplastics, recommended for kitchen, all imported, has wrapped edge variant."
+        },
+        {
+          "name": "Sintered Stone",
+          "product details": "9mm of stone on aluminum frame, mostly as doors, man made / synthetic."
+        },
+        {
+          "name": "Lacquer",
+          "also known as": "water based spray",
+          "product details": "MDF Board, water based paint spray or powder coat, glittery, electrostatic process, can be submerged in water up to 70 hours all over (only water based), for curved cabinet designs (both)."
+        },
+        {
+          "name": "Vinyl Wrap",
+          "product details": "made out of MDF Board, it is a Wrapping, edgeless, has multiple pieces of frame, Nice texture"
+        },
+        {
+          "name": "Colour Glass",
+          "product details": "made out of MDF Board, has either aluminium frame or wrapped edge variant."
+        },
+        {
+          "name": "Aluminium Frame Glass",
+          "product details": "uses Tempered glass made with CCC Certification"
+        },
+        {
+          "name": "Leather",
+          "product details": "synthetic leather, Wrapped around an aluminium frame."
+        },
+        {
+          "name": "Decorative Back Panel",
+          "product details": "Plywood wall panel with prints, cannot be custom designed but can use a variety of our preset design."
+        }
+      ]
     },
-    "summary": "ZBOM Malaysia brings industry 4.0 advancements to malaysia, with fully automated and precision manufacturing, as well as health and environment certifications of e0 and enf formaldehyde ratings.",
-    "about": "ZBOM Malaysia, as a franchise of ZBOM Home, brings over 22 years of excellence in whole-house customization, supported by five mega factories and German HOMAG technology, producing 6 million cabinet sets yearly for 4,000 stores globally. With trusted partners like Blum, Hettich, and Hafele, we deliver top-tier design, quality, and craftsmanship to each customized home. Our Mission is simple, To create a Better Home and better Life for every customer, driven by one purpose JOY. Our values are to bring Customer-first, continuous self-improvement, ethical business practices. we want to To become a leading enterprise in the global home industry.",
-    "latest promotion": [
-      "additional 12 months warranty for our doors",
-      "free design and 3D"
-    ],
-    "certifications": {
-      "from": ["CNAS", "SGS", "CQC", "FSC", "CFCC", "Global Green Tag"],
-      "Global Green Tag": "Global GreenTag certification is a prestigious ecolabel that independently assures the sustainability and fitness of products throughout their lifecycle. Recognised worldwide, it provides a robust framework for assessing a product’s environmental impact."
-    },
-    "pricing": "for any inquiries, do whatsapp us. NEVER ASSUME COST OR PRICE.",
-    "formaldehyde": {
-      "zbom": "certified E0 and ENF internationally for your safety and quality of living.",
-      "ratings": {
-        "E2": "emissions at >0.124mg/m³",
-        "E1": "emissions at ≤0.124mg/m³",
-        "E0": "emissions at ≤0.050mg/m³",
-        "Super E0": "emissions at ≤0.35mg/m³, a standard used by Malaysia adopted from China for those who couldn't reach ENF",
-        "ENF": "emissions at ≤0.025mg/m³, ENF is one of the strictest standards for formaldehyde emission in the world"
+    "professional partners, suppliers and raw materials brands": {
+      "Blum": {
+        "url": "https://www.blum.com/sg/en/",
+        "purpose": "Storage systems, drawers, hinges, lift systems, handles and more."
+      },
+      "Hettich": {
+        "url": "https://www.hettich.com/en-sg/homepage",
+        "purpose": "Storage systems, drawers, hinges, handles and more."
+      },
+      "Rehau": {
+        "url": "https://www.rehau.com/sg-en/products",
+        "purpose": "Laminates, edging (edgebands) and interior vinyl film, plumbing, window and door systems and more"
+      },
+      "Wei Jie 伟杰": {
+        "url": "https://weijiemfc.com/",
+        "purpose": "Door, wall, cabinet and furniture decorative panels including Veneer"
+      },
+      "EGGER": {
+        "url": "https://www.egger.com/en",
+        "purpose": "Laminates, edging and interior vinyl film"
+      },
+      "Schattdecor": {
+        "url": "https://www.schattdecor.com/en/",
+        "purpose": "Laminates and interior vinyl film"
+      },
+      "caesarstone": {
+        "url": "https://www.caesarstone.sg/",
+        "purpose": "Quartz, Mineral and Porcelain stone top provider"
+      },
+      "HOMAG": {
+        "url": "https://www.homag.com/en/",
+        "purpose": "CNC Machines with laser precision cutting and drilling wood"
+      },
+      "kronospan": {
+        "url": "https://kronospan.com/en_EN",
+        "purpose": "particle, MDF and HDF board manufacturer, PET Laminates and so on"
+      },
+      "DTC": {
+        "url": "https://en.dtcdtc.com/",
+        "purpose": "sliding drawer and door systems"
+      },
+      "HAFELE": {
+        "url": "https://www.hafele.com/us/en/",
+        "purpose": "Storage systems, drawers, hinges, handles and more."
+      },
+      "CLEAF": {
+        "url": "https://cleaf.it/en/",
+        "purpose": "Laminates and interior vinyl film"
+      },
+      "Henkel": {
+        "url": "https://www.henkel.com/",
+        "purpose": "Adhesive and coating supplier"
+      },
+      "OXO": {
+        "url": "http://en.oxo.com.cn/",
+        "purpose": "an Italian high-end sanitary ware brand, inherits Italian fashion elements and embodies the Italian light luxury and simple design concept"
+      },
+      "DEKTON by Cosentino": {
+        "url": "https://www.cosentino.com/en-my/dekton/",
+        "purpose": "Dekton is a carbon neutral ultracompact porcelain surface with an optimised manufacturing process inspired by the beauty and aesthetics of natural stone that goes beyond nature, achieving the highest product performance"
+      },
+      "LX Hausys by LG": {
+        "url": "https://www.lxhausys.com/gl/index",
+        "purpose": "Laminates and interior vinyl film, PET laminates"
+      },
+      "Bodaq by Hyundai": {
+        "url": "https://bodaq.com/",
+        "purpose": "Laminates and interior vinyl film"
+      },
+      "Renolit": {
+        "url": "https://www.renolit.com/en",
+        "purpose": "Producer of laminates, coating, accessories and more"
+      },
+      "Robam": {
+        "url": "https://robamliving.com/",
+        "purpose": "Kitchen Appliance provider"
+      },
+      "ARIS": {
+        "url": "http://www.chinaaris.com/",
+        "purpose": "Furniture, Sofa and Beds provider"
+      },
+      "AIPU": {
+        "url": "https://www.aipusafe.com/",
+        "purpose": "Safe Boxes"
+      },
+      "Bosch": {
+        "url": "https://www.bosch.com/",
+        "purpose": ""
+      },
+      "Noritz": {
+        "url": "https://www.noritzglobal.com/product.html",
+        "purpose": "Water heater, stove hob and hood"
+      },
+      "Yeedi": {
+        "url": "https://www.yeedi.com/us",
+        "purpose": "Robot Vacuums"
+      },
+      "Panasonic": {
+        "url": "https://www.panasonic.com/",
+        "purpose": ""
+      },
+      "3M": {
+        "url": "https://www.3m.com/",
+        "purpose": ""
+      },
+      "Zwilling": {
+        "url": "https://www.zwilling.com/",
+        "purpose": "Cullinary tools supplier"
+      },
+      "Basistem": {
+        "url": "https://www.basistem-swiss.com/en",
+        "purpose": "Cabinet storage management"
+      },
+      "Kesseboehmer": {
+        "url": "https://www.kesseboehmer.com/en",
+        "purpose": "storage solutions"
+      },
+      "Kinetic": {
+        "url": "https://www.kinetic.com.cn/",
+        "purpose": "Loose furniture manufacturer"
       }
     },
-    "products": [
-      {
-        "name": "melamine",
-        "product details": "Could be particle board (chipboard) or plywood, Class A - cheapest from China, Class B > - more premium from Austria and Swiss etc, an 18mm can be 1.5x stronger than 16mm."
-      },
-      {
-        "name": "PVC",
-        "product details": "made from MDF Board, no sharp edges, smooth corners, nice indenting or emboss, More durable than melamine, Easy to clean and maintain."
-      },
-      {
-        "name": "Timber Veneer",
-        "product details": "High density fibre (HDF), 4 layers from timbre wood itself, realistic wood feel."
-      },
-      {
-        "name": "UV Lacquer (4G Panel)",
-        "product details": "technically like melamine but better film, made from particle board, strong, has a defined edge."
-      },
-      {
-        "name": "Nano Plate",
-        "product details": "made from Particle board, nice painted texture, less hand marks."
-      },
-      {
-        "name": "PET",
-        "product details": "made out of MDF Board, usually is applied like a stick on, it is food safe, safe from microplastics, recommended for kitchen, all imported, has wrapped edge variant."
-      },
-      {
-        "name": "Sintered Stone",
-        "product details": "9mm of stone on aluminum frame, mostly as doors, man made / synthetic."
-      },
-      {
-        "name": "Lacquer",
-        "also known as": "water based spray",
-        "product details": "MDF Board, water based paint spray or powder coat, glittery, electrostatic process, can be submerged in water up to 70 hours all over (only water based), for curved cabinet designs (both)."
-      },
-      {
-        "name": "Vinyl Wrap",
-        "product details": "made out of MDF Board, it is a Wrapping, edgeless, has multiple pieces of frame, Nice texture"
-      },
-      {
-        "name": "Colour Glass",
-        "product details": "made out of MDF Board, has either aluminium frame or wrapped edge variant."
-      },
-      {
-        "name": "Aluminium Frame Glass",
-        "product details": "uses Tempered glass made with CCC Certification"
-      },
-      {
-        "name": "Leather",
-        "product details": "synthetic leather, Wrapped around an aluminium frame."
-      },
-      {
-        "name": "Decorative Back Panel",
-        "product details": "Plywood wall panel with prints, cannot be custom designed but can use a variety of our preset design."
-      }
-    ]
+    "design themes": {
+      "living": [
+        {
+          "name": "Starry Mood",
+          "doors": [
+            "Group 1 Melamine - A Class Dark Gray",
+            "Group 1 Melamine - A Class Caramel Pink",
+            "Group 1 Melamine - A Class Silver Pear Gray",
+            "Group 1 Melamine - A Class Brocade Stone Pattern"
+          ],
+          "carcass": [
+            "Melamine - Caramel Pink",
+            "Melamine - Silver Pear Gray",
+            "Decorative Back Panel - Gray Grid",
+            "Melamine - Gray Dermatoglyph",
+            "Melamine - Warm White"
+          ],
+          "countertop": "Gothenburg Classic Crystal Gray",
+          "sentiments": "bright beige colors with some gray accents, subtle pink pops around",
+          "kitchen link": "https://www.zbomhome.com/p_display.php?id=67"
+        },
+        {
+          "name": "Seira",
+          "doors": [
+            "Group 1 Melamine - A Class Star-studded",
+            "Group 3 Eco-friendly Water-based Paint Ancient Gray",
+            "Group 1 Melamine - A Class Supreme Gray",
+            "Group 4 PVC - A Class Iron Gun Silver"
+          ],
+          "carcass": [
+            "Melamine - Dark Cloud Gray",
+            "Decorative Back Panel - Jin Mi",
+            "Melamine - Saab Stone Grain"
+          ],
+          "countertop": "Corina Platinum - B Class Snow Cloud",
+          "sentiments": "has grays, contrast well with beige doors, supplemented with warm lighting strips",
+          "kithcen link": "https://www.zbomhome.com/p_display.php?id=64"
+        },
+        {
+          "name": "Fantasy II",
+          "doors": [
+            "Group 1 Melamine - A Class Beige",
+            "Group 1 Melamine - A Class Dark Cloud Gray",
+            "Group 1 Melamine - A Class Silver Pear Yellow",
+            "Group 1 Melamine - A Class Silver Pear Gray",
+            "Group 1 Melamine - A Class Silver Pear Ash",
+            "Group 1 Melamine - A Class Black Stone Grain"
+          ],
+          "carcass": [
+            "Melamine - Fir",
+            "Melamine - Saab Stone Grain",
+            "Melamine - Gray Dermatoglyph",
+            "Powder Spraying - Dark Blue",
+            "Melamine - Warm White"
+          ],
+          "countertop": "Gothenburg Deluxe Xuening",
+          "sentiments": "has grays, contrast well with beige doors, supplemented with warm lighting strips"
+        },
+        {
+          "name": "High Times II",
+          "doors": [
+            "Group 1 Melamine - A Class Beige",
+            "Group 1 Melamine - A Class Fir",
+            "Group 1 Melamine - A Class Black Stone Grain"
+          ],
+          "carcass": ["Melamine - Fir"],
+          "countertop": "Gothenburg Deluxe Elizabeth",
+          "sentiments": "clean white and dark wood colors close to muji, but darker"
+        },
+        {
+          "name": "Bach II",
+          "doors": [
+            "Group 1 Melamine - A Class Monihei",
+            "Group 1 Melamine - A Class Cloud Mud White"
+          ],
+          "carcass": ["Melamine - Monihei", "Melamine - Saab Stone Grain"],
+          "countertop": "Corina Platinum - A Class Murdol Gray",
+          "sentiments": "dark classic wood shelvings with a contrast of white",
+          "wardrobe link": "https://www.zbomhome.com/p_display.php?id=79"
+        },
+        {
+          "name": "Ayers II",
+          "doors": [
+            "Group 1 Melamine - B Class Gray Cashmere",
+            "Group 1 Melamine - A Class Chromix Anthracite",
+            "Group 1 Melamine - A Class Moluo Cocoa",
+            "Group 4 PVC - A Class Dark Gray Elm",
+            "Group 2 Melamine - B Class Gray Oak"
+          ],
+          "carcass": [
+            "Melamine - Beige Cashmere",
+            "Melamine - Chromix Anthracite",
+            "Melamine - Moluo Cocoa",
+            "Decorative Back Panel - Meilange",
+            "Melamine - Saab Stone Grain"
+          ],
+          "countertop": "Corina Platinum - A Class Tianshan White",
+          "sentiments": "dark classic wood shelvings with a contrast of white, abit muji kitchen",
+          "kitchen link": "https://www.zbomhome.com/p_display.php?id=54",
+          "wardrobe link": "https://www.zbomhome.com/p_display.php?id=78"
+        },
+        {
+          "name": "Kazamoto",
+          "doors": [
+            "Group 2 UV Lacquer - A Class Cloud Wing White",
+            "Group 1 Melamine - A Class Yellow Oak",
+            "Group 1 Melamine - A Class Silver Pear Gray"
+          ],
+          "carcass": [
+            "Melamine - Fir",
+            "Melamine - Silver Pear Gray",
+            "Melamine - Light Gray Cotton-linen"
+          ],
+          "countertop": "Sintered Stone - C Class Pandora",
+          "sentiments": "a white punch with some hints of natural wood colors",
+          "kitchen link": "https://www.zbomhome.com/p_display.php?id=59"
+        },
+        {
+          "name": "Cloud",
+          "doors": [
+            "Group 2 UV Lacquer - A Class Misty Rain Cloud Wave",
+            "Group 1 Melamine - A Class Misty Orange",
+            "Group 1 Melamine - A Class Silver Pear Gray"
+          ],
+          "carcass": [
+            "Melamine - Misty Orange",
+            "Melamine - Silver Pear Gray",
+            "PET - Gray Grid",
+            "Melamine - Saab Stone Grain"
+          ],
+          "countertop": "Gothenburg Classic Starry Gray",
+          "sentiments": "funky orange that matches well with scandinavian theme with beige doors and bronze accessories",
+          "kitchen link": "https://www.zbomhome.com/p_display.php?id=57",
+          "wardrobe link": "https://www.zbomhome.com/p_display.php?id=82"
+        },
+        {
+          "name": "Oscar",
+          "doors": [
+            "Group 2 UV Lacquer - A Class Yanboya Gray",
+            "Group 2 UV Lacquer - A Class Dazzling Shadow Elegant White"
+          ],
+          "carcass": [
+            "Melamine - Gray Dermatoglyph",
+            "Decorative Back Panel - Terrazzo",
+            "Melamine - Saab Stone Grain"
+          ],
+          "countertop": "Corina Platinum - B Class Heimu Cliff",
+          "sentiments": "luxurious gray door panels with golden stripes"
+        },
+        {
+          "name": "Time machine",
+          "doors": [
+            "Group 1 Melamine - A Class Mustard Yellow",
+            "Group 3 PET - A Class Cream White",
+            "Group 1 Melamine - A Class Silver Pear Gray"
+          ],
+          "carcass": [
+            "Melamine - Saab Stone Grain",
+            "Melamine - Silver Pear Gray"
+          ],
+          "countertop": "Corina Platinum - B Class Snow Cloud",
+          "sentiments": "creamy white doors with dark natural wood color and hints of mustard yellow"
+        },
+        {
+          "name": "San Carlo II & III",
+          "doors": [
+            "Group 1 Melamine - A Class Moluo Cocoa",
+            "Group 3 PET - A Class Streamer"
+          ],
+          "carcass": [
+            "Melamine - Moluo Cocoa",
+            "Melamine - Striped Cyan",
+            "Melamine - Saab Stone Grain"
+          ],
+          "countertop": "Corina Platinum - B Class Snow Cloud",
+          "sentiments": "classic dark wood with some light beige contrast",
+          "kitchen link": "https://www.zbomhome.com/p_display.php?id=63"
+        },
+        {
+          "name": "Chloe",
+          "doors": ["Group 3 PET - A Class Castle in the Sky"],
+          "carcass": [
+            "Melamine - Dark Cloud Gray",
+            "Decorative Back Panel - Meilange"
+          ],
+          "sentiments": "doors with a hint of rainbow effect thanks to its PET material, with some gray accents",
+          "wardrobe link": "https://www.zbomhome.com/p_display.php?id=81"
+        },
+        {
+          "name": "Lolita",
+          "doors": [
+            "Group 1 Melamine - A Class Gray Dermatoglyph",
+            "Group 3 Eco-friendly Water-based Paint - A Class Elegant White",
+            "Group 3 Eco-friendly Water-based Paint - A Class Soot Green",
+            "Group 8 Timber Veneer - C Class Elm",
+            "Group 3 Eco-friendly Water-based Paint - Ancient Gray"
+          ],
+          "carcass": ["Melamine - Gray Dermatoglyph", "Melamine - Warm White"],
+          "countertop": "Gothenburg Deluxe Auspicious Cloud White",
+          "sentiments": "when you want green in your design, abit like Pandan"
+        },
+        {
+          "name": "Meteor Shower",
+          "doors": [
+            "Group 3 PET - A Class Flash Silver Gray",
+            "Group 3 PET - A Class Flash Silver White"
+          ],
+          "carcass": [
+            "Melamine - Gray Coﬀee",
+            "Decorative Back Panel - Greenland Pattern",
+            "Melamine - Black Stone Grain"
+          ],
+          "sentiments": "when you want to feel like youre in a space ship, these PET finishes have a little glitter"
+        },
+        {
+          "name": "Pianolude III",
+          "doors": [
+            "Group 3 Powder Spraying Lacquer - A Class Khaki Gray",
+            "Group 3 Powder Spraying Lacquer - A Class Graphite Gray",
+            "Group 3 PET - A Class Gray Grid"
+          ],
+          "carcass": [
+            "Melamine - Gray Dermatoglyph",
+            "PET - Gray Grid",
+            "Melamine - Fir"
+          ],
+          "countertop": "Sintered Stone-B Class Snowy River",
+          "sentiments": "a nice modern off white and gray theme",
+          "kitchen link": "https://www.zbomhome.com/p_display.php?id=61"
+        },
+        {
+          "name": "Aurora",
+          "doors": [
+            "Group 3 Powder Spraying Lacquer - A Class Lafite Red",
+            "Group 3 Powder Spraying Lacquer - A Class Starry White",
+            "Group 3 Powder Spraying Lacquer - A Class Graphite Gray",
+            "Group 1 Melamine - A Class Moluo Cocoa"
+          ],
+          "carcass": [
+            "Melamine - Moluo Cocoa",
+            "PET - Decorative Back Panel Grid",
+            "Melamine - Saab Stone Grain"
+          ],
+          "countertop": "Sintered Stone- C Class Bohemia",
+          "sentiments": "a dark or bright theme depending on white or gray doors, but mainly accent with maroon red, suitable for mediterranean theme",
+          "kitchen link": "https://www.zbomhome.com/p_display.php?id=52",
+          "wardrobe link": "https://www.zbomhome.com/p_display.php?id=76"
+        },
+        {
+          "name": "Coral Sea",
+          "doors": [
+            "Group 3 Eco-friendly Water-based Paint - A Class Elegant White",
+            "Group 3 Eco-friendly Water-based Paint - A Class Amber Orange",
+            "Group 1 Melamine - A Class Gray Dermatoglyph"
+          ],
+          "carcass": [
+            "Melamine - Gray Dermatoglyph",
+            "Melamine - Warm White",
+            "Melamine - Saab Stone Grain"
+          ],
+          "countertop": "DuPont Stone Glacier Lake",
+          "sentiments": "just like a red rock sea covered with white sand"
+        }
+      ],
+      "enjoy": [
+        {
+          "name": "Hebe",
+          "doors": [
+            "Group 4 PVC - A Class Elegant White Embossing",
+            "Group 4 PVC - A Class White Oak"
+          ],
+          "carcass": ["Melamine - White Wood Grain", "Melamine - Warm White"],
+          "countertop": "Corina Platinum - B Class Palm",
+          "sentiments": "luxurious door panels with framed edges"
+        },
+        {
+          "name": "Paris",
+          "doors": [
+            "Group 4 PVC - A Class Arctic Grey",
+            "Group 4 PVC - A Class Sweet Tea Orange",
+            "Group 1 Melamine - A Class Brocade Stone Pattern"
+          ],
+          "carcass": ["Melamine - Pearl White", "Melamine - Warm White"],
+          "countertop": "Corina Platinum - B Class Snow Cloud",
+          "sentiments": "a european or scandinavian feel"
+        },
+        {
+          "name": "Mosey Holiday Ⅲ",
+          "doors": [
+            "Group 4 PVC - A Class Matte Pink",
+            "Group 4 PVC - A Class Cloudy Gray",
+            "Group 4 PVC - Milk White"
+          ],
+          "carcass": [
+            "Melamine - Gray Coffee",
+            "Melamine - Warm White",
+            "Melamine - Saab Stone Grain"
+          ],
+          "countertop": "Gothenburg Classic Autumn Moon",
+          "sentiments": "if you really like pink and want a soft touch"
+        },
+        {
+          "name": "Kam",
+          "doors": [
+            "Group 4 PVC - A Class Arctic Grey",
+            "Group 4 PVC - Sweet Tea Orange"
+          ],
+          "carcass": [
+            "Melamine - Off-white Cotton-linen",
+            "Melamine - Warm White"
+          ],
+          "countertop": "Gothenburg Classic Autumn Moon",
+          "sentiments": "abit like coral sea but feels more dry, like a sandy dessert with some brick reds",
+          "kitchen link": "https://www.zbomhome.com/p_display.php?id=39",
+          "wardrobe link": "https://www.zbomhome.com/p_display.php?id=73"
+        },
+        {
+          "name": "Rossetti",
+          "doors": [
+            "Group 3 Lacquer - A Class Dark Green",
+            "Group 4 PVC - A Class Beth White"
+          ],
+          "carcass": [
+            "Melamine - Fir",
+            "Melamine - Dark Cloud Gray",
+            "Decorative back panel - Jin Mi"
+          ],
+          "sentiments": "abit like Lolita but more prominent greens"
+        },
+        {
+          "name": "Simbach III",
+          "doors": [
+            "Group 4 PVC - A Class Selika Light Gray",
+            "Group 4 PVC - A Class Selika Agate Gray",
+            "Group 1 Melamine - A Class Fir",
+            "Group 1 Melamine - A Class Black Stone Grain",
+            "Group 1 Melamine - A Class Silver Pear Yellow"
+          ],
+          "carcass": [
+            "Melamine - Fir",
+            "Melamine - Gray Coffee",
+            "Melamine - Saab Stone Grain",
+            "Melamine - Warm White"
+          ],
+          "countertop": "Gothenburg Master Tea Core",
+          "sentiments": "Luxurious shiny off whites with dark wood"
+        },
+        {
+          "name": "West River Moon",
+          "doors": [
+            "Group 5 Viny Wrap - A Class Late Autumn",
+            "Group 5 Viny Wrap - A Class Jade Paste",
+            "Group 1 Melamine - A Class Fir",
+            "Group 1 Melamine - A Class Black Stone Grain",
+            "Group 5 Vinyl Wrap - A Class Jade Slurry"
+          ],
+          "carcass": [
+            "Melamine - Moluo Cocoa",
+            "Decorative Back Panel - Chinoiserie",
+            "Melamine - Gray Dermatoglyph",
+            "Melamine - Saab Stone Grain",
+            "Chinoiserie"
+          ],
+          "countertop": "Sintered Stone - B Class Snowy River",
+          "sentiments": "White with a bit of coffee colour"
+        },
+        {
+          "name": "Potland",
+          "doors": [
+            "Group 5 Viny Wrap - A Class Light Gray",
+            "Group 5 Vinyl Wrap - A Class Light Cocoa Gray"
+          ],
+          "carcass": ["Melamine - Pearl White", "Melamine Warm White"],
+          "countertop": "Corina Platinum - A Class Milan White",
+          "sentiments": "very monotonous gray and white but the textured glass brings character"
+        },
+        {
+          "name": "Gray Mocha",
+          "doors": [
+            "Group 5 Viny Wrap - A Class Light Gray",
+            "Group 8 Timber Veneer - C Class White Oak",
+            "Group 5 Vinyl Wrap - B Class Light Gray"
+          ],
+          "carcass": [
+            "Melamine - Fir",
+            "Melamine - Gray Coffee",
+            "Melamine - Warm White"
+          ],
+          "countertop": "Corina Platinum - A Class Milan White",
+          "sentiments": "very monotonous gray and white but the textured glass brings character"
+        },
+        {
+          "name": "Zurich II",
+          "doors": ["Group 4 PVC - A Class Warm White Pockmarked Surface"],
+          "carcass": ["Melamine - Warm White", "Melamine - Gray Coffee"],
+          "countertop": "Corina Platinum - B Class Snow Cloud",
+          "sentiments": "very monotonous gray and white but the textured glass brings character"
+        },
+        {
+          "name": "Raphael",
+          "doors": [
+            "Group 3 Powder Spraying Lacquer - A Class Khaki Gray",
+            "Group 4 PVC - A Class Iron Gun Silver"
+          ],
+          "carcass": ["Melamine - Fir"],
+          "countertop": "Corina Platinum - A Class Milan White",
+          "sentiments": "very monotonous gray and white but the textured glass brings character",
+          "kitchen link": "https://www.zbomhome.com/p_display.php?id=41"
+        },
+        {
+          "name": "Tasman Rock",
+          "doors": [
+            "Group 8 Sintered Stone - A Class Snowy River",
+            "Group 8 Timber Veneer - C Class Velveteen Brown"
+          ],
+          "carcass": ["Melamine - Saab Stone Grain"],
+          "countertop": "Sintered Stone - B Class Snowy River",
+          "sentiments": "very monotonous gray and white but the textured glass brings character"
+        }
+      ],
+      "pure": [
+        {
+          "name": "Manchester",
+          "doors": [
+            "Group 8 Sintered Stone - A Class Thousand Buddha Rock Gray",
+            "Group 8 Sintered Stone - A Class Ancient Gray"
+          ],
+          "carcass": ["Melamine - Fir", "Melamine - Saab Stone Grain"],
+          "countertop": [
+            "Sintered Stone - B Class Armani Ash",
+            "Sintered Stone - B Class Flying Dragon Rock"
+          ],
+          "sentiments": "dark stone looks with supplement of warm ambient lighting, nice with glass display",
+          "kitchen link": "https://www.zbomhome.com/p_display.php?id=71"
+        },
+        {
+          "name": "Armani",
+          "doors": [
+            "Group 9 Sintered Stone - B Class Phantom Gray",
+            "Group 9 Sintered Stone - B Class Smoke Cloud"
+          ],
+          "carcass": ["Melamine - Fir", "Melamine - Saab Stone Grain"],
+          "countertop": "Sintered Stone - C Class Cloud",
+          "sentiments": "dark stone looks with white finish"
+        },
+        {
+          "name": "LEECO",
+          "doors": [
+            "Group 8 Timber Veneer - C Class White Oak",
+            "Group 3 Lacquer - A ClassMatte Light Coffee"
+          ],
+          "carcass": ["Melamine - Larch"],
+          "sentiments": "Looks like a modern dark wood luxurious hotel"
+        },
+        {
+          "name": "Manhattan",
+          "doors": ["Group 3 Lacquer - A Class Frosted Gray", "Rock Black"],
+          "carcass": ["Melamine - Fir"],
+          "sentiments": "dark wood matchin leather fashion, a bit cluttered feel"
+        },
+        {
+          "name": "Manhattan II",
+          "doors": [
+            "Group 3 Lacquer - A Class Matte Pink",
+            "Group 1 Melamine - A Class Fir",
+            "Group 3 PET - A Class Gray Grid"
+          ],
+          "carcass": ["Melamine - Fir", "Decorative Back Panel - Terrazzo"],
+          "sentiments": "more cleaner than Manhattan but alot of leading lines"
+        },
+        {
+          "name": "Chic",
+          "doors": [
+            "Group 8 Wrapped Edge - A Class Frosted White",
+            "Group 8 Wrapped Edge - A Class Elegant Gray",
+            "Group 8 Wrapped Edge - A Class Crystal Gray",
+            "Group 8 Timber Veneer - C Class Walnut"
+          ],
+          "carcass": [
+            "Walnut",
+            "Timber Veneer - Chinoiserie",
+            "Melamine - Warm White"
+          ],
+          "countertop": "Caesar Stone Deep Sea Vortex",
+          "sentiments": "when you want a mix of modern and classic wood"
+        },
+        {
+          "name": "Chic II",
+          "doors": [
+            "Group 7 PET - B Class Juncus Gray",
+            "Group 7 PET - B Class Flower White"
+          ],
+          "carcass": [
+            "Walnut",
+            "Decorative Back Panel - Patterned Board",
+            "Melamine - Saab Stone Grain"
+          ],
+          "countertop": "Corina Platinum - B Class Snow Cloud",
+          "sentiments": "more personality with some decorative back panels"
+        },
+        {
+          "name": "Cezanne II",
+          "doors": [
+            "Group 8 Timber Veneer - C Class Elm",
+            "Group 1 Melamine - A Class Monihei",
+            "Group 3 Powder Spraying Lacquer - A Class Graphite Gray"
+          ],
+          "carcass": [
+            "Melamine - Monihei",
+            "Leather - Beige Leather Back Panel",
+            "Melamine - Saab Stone Grain"
+          ],
+          "countertop": "Sintered Stone - C Class Lava",
+          "sentiments": "abit more greenish natural wood colors"
+        },
+        {
+          "name": "The Orchid Pavilion",
+          "doors": ["Group 7 Timber Veneer - B Class Flow Cloud Walnut"],
+          "carcass": [
+            "Plywood Veneer - Dark Cloud Gray",
+            "Melamine - Saab Stone Grain",
+            "Twill Mosaic"
+          ],
+          "countertop": "Sintered Stone - C Class Pandora",
+          "sentiments": "feels oriental",
+          "kitchen link": "https://www.zbomhome.com/p_display.php?id=72"
+        },
+        {
+          "name": "Mandheling",
+          "doors": ["Group 8 Timber Veneer - C Class Oak Veneer"],
+          "carcass": ["Melamine - Saab Stone Grain"],
+          "countertop": "Corina Platinum - B Class Snow Cloud",
+          "sentiments": "dark wood with white top"
+        },
+        {
+          "name": "Komi Forest",
+          "doors": ["Group 8 Timber Veneer - C Class Oak Veneer"],
+          "carcass": ["Melamine - Gray Dermatoglyph", "Melamine - Gall"],
+          "sentiments": "very dark wood and classic, suitable for warm light, looks luxurious"
+        },
+        {
+          "name": "Bringle",
+          "doors": [
+            "Group 8 Leather - A Class Gray Embossing",
+            "Group 8 Leather - A Class Gray Horizontal Texture",
+            "Group 3 Powder Spraying Lacquer - A Class Graphite Gray"
+          ],
+          "carcass": [
+            "Melamine - Monihei",
+            "Decorative Back Panel - Forest Secret"
+          ],
+          "sentiments": "a wardrobe set with a leather finish",
+          "dressing table": "has a shelf lift system, the dressing table can be an island or half to a wall. the materials are fixed at different leather options only."
+        },
+        {
+          "name": "Hepburn",
+          "doors": [
+            "Group 10 Leather - B Class Classic Gray",
+            "Group 1 Melamine - A Class Monihei"
+          ],
+          "carcass": ["Melamine - Monihei"],
+          "sentiments": "another leather option with dark wood accents"
+        }
+      ]
+    }
   },
   "property": {
     "topic": "housing, condo, landed, property, real estate",

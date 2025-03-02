@@ -1,3 +1,5 @@
+import asyncio
+from functools import wraps
 import json
 import os
 import time
@@ -139,31 +141,31 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     # )
     try:
         await zep.graph.add(
-            data=str(get_file(fact_file, 'json')),
+            data=str(get_file(fact_file, 'json')['main']),
             user_id=check_username_or_id(user),
             type="json",
         )
 
         await zep.graph.add(
-            data=str(get_file('zbom_brands', 'json')),
+            data=str(get_file(fact_file, 'json')['design themes']['enjoy']),
             user_id=check_username_or_id(user),
             type="json",
         )
 
         await zep.graph.add(
-            data=str(get_file('zbom_design_enjoy', 'json')),
+            data=str(get_file(fact_file, 'json')['design themes']['pure']),
             user_id=check_username_or_id(user),
             type="json",
         )
 
         await zep.graph.add(
-            data=str(get_file('zbom_design_living', 'json')),
+            data=str(get_file(fact_file, 'json')['design themes']['living']),
             user_id=check_username_or_id(user),
             type="json",
         )
 
         await zep.graph.add(
-            data=str(get_file('zbom_design_pure', 'json')),
+            data=str(get_file(fact_file, 'json')['"professional partners, suppliers and raw materials brands"']),
             user_id=check_username_or_id(user),
             type="json",
         )
@@ -248,7 +250,36 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
 #     print('9. send reply to telegram')
 #     await update.message.reply_text(llm_reply)
 
+
+# def send_action(action):
+#     """Sends `action` while processing func command."""
+
+
+#     def decorator(func):
+#         @wraps(func)
+#         async def command_func(update, context, *args, **kwargs):
+#             context.user_data['isLoading'] = True
+#             # await context.bot.send_chat_action(chat_id=update.effective_message.chat_id, action=action)
+#             # hi = await func(update, context,  *args, **kwargs)
+#             # print(hi)
+#             # return hi
+#             async def loopUntilDone():
+#                 while context.user_data['isLoading'] == True:
+#                     print('in loop')
+#                     await context.bot.send_chat_action(chat_id=update.effective_message.chat_id, action=action)
+#                     time.sleep(5)
+
+#             return await asyncio.gather(loopUntilDone(), func(update, context,  *args, **kwargs))
+#         return command_func
+    
+#     return decorator
+
+
+# @send_action('typing')
 async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
+    # typing = await update.message.reply_text('typing..')
+    # print(typing)
+    await context.bot.send_chat_action(chat_id=update.effective_message.chat_id, action='Typing')
     context.user_data['isLoading'] = True
     # while context.user_data['isLoading']:
     #     if context.user_data['isLoading']:
@@ -269,6 +300,7 @@ async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
 
         # need to force user when user session ended
         try:
+            await context.bot.send_chat_action(chat_id=update.effective_message.chat_id, action='Typing')
             await zep.memory.add_session(
             user_id=check_username_or_id(update.effective_user),
             session_id=context.user_data['session_id'],
@@ -284,11 +316,13 @@ async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
         return
 
     print('4. add inquiry to zep')
+    await context.bot.send_chat_action(chat_id=update.effective_message.chat_id, action='Typing')
     await zep.memory.add(
         session_id=context.user_data['session_id'],
         messages=[Message(role_type="user", role=context.user_data['user_name'], content=update.message.text)],
     )
 
+    await context.bot.send_chat_action(chat_id=update.effective_message.chat_id, action='Typing')
     memory = await zep.memory.get(session_id=context.user_data['session_id'])
 
     print('5. get memory from zep')
@@ -299,38 +333,42 @@ async def bot_reply(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
         # await send_reply(update,memory, context)
     # await send_reply(update,memory, context)
 
-    await context.bot.send_chat_action(chat_id=update.effective_chat.id, action="typing")
+    # await context.bot.send_chat_action(chat_id=update.effective_chat.id, action="typing")
+        
 
     print('6. compile message for openai')
     messages = [
             {"role": "system", "content": get_file(rules_file, 'text')},
-            {"role": "system", "content": str(get_file('zbom_facts_full', 'json'))},
+            {"role": "system", "content": str(get_file(fact_file, 'json'))},
             {"role": "assistant", "content": context.user_data['last_bot_message']},
             {"role": "system", "content": memory.context},
             {"role": "user", "content": update.message.text},
         ]
 
     print('7. hit openai')
+    await context.bot.send_chat_action(chat_id=update.effective_message.chat_id, action='Typing')
     response = client.chat.completions.create(
             model=model,
             messages=messages,
             # tools=tools,
         )
-    
 
     print('8. openai reply, add to zep')
     llm_reply = response.choices[0].message.content
     try:
+        await context.bot.send_chat_action(chat_id=update.effective_message.chat_id, action='Typing')
         await zep.memory.add(
             session_id=context.user_data['session_id'],
             messages=[Message(role_type="assistant", role=bot_name, content=llm_reply[:2499])],
         )
     except Exception as e:
         print(e)
-    context.user_data['isLoading'] = False
     context.user_data['last_bot_message']=llm_reply
+    # context.user_data['isLoading'] = False
     print('9. send reply to telegram')
+    # await update.message.delete(message_id = typing.message_id, chat_id = update.effective_message.chat_id)
     await update.message.reply_text(llm_reply)
+    return 'done'
 
 async def delete_user(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     global user_name
@@ -340,7 +378,6 @@ async def delete_user(update: Update, context: ContextTypes.DEFAULT_TYPE) -> Non
     await update.message.reply_html(
         rf"system message: profile deleted successfully. please /start"
     )
-
 
 
 def main() -> None:
